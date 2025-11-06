@@ -1,0 +1,16 @@
+body {
+  background: #1e1e1e;
+  color: #ddd;
+  font-family: monospace;
+  padding: 20px;
+}
+a {
+  color: #4fc3f7;
+  text-decoration: none;
+}
+pre {
+  background: #111;
+  border: 1px solid #333;
+  padding: 10px;
+  overflow-x: auto;
+}

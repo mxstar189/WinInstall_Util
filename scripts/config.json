@@ -1,0 +1,9 @@
+{
+    "IsoPath": "D:\\Win10_Clean.iso",
+    "UpdateDir": "C:\\updates",
+    "WorkDir": "C:\\Win10Work",
+    "MountDir": "C:\\mount",
+    "OutputIso": "C:\\Win10_Updated.iso",
+    "OscdimgPath": "C:\\Program Files (x86)\\Windows Kits\\10\\Assessment and Deployment Kit\\Deployment Tools\\amd64\\Oscdimg\\oscdimg.exe",
+    "UsbDrive": "E:"
+}

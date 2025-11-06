@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Config - WinInstall Util</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Configuration</h1>
+  <p>Note: Due to browser security restrictions, paths must be typed manually. Use absolute paths like D:\path\to\file.iso</p>
+  <form method="post">
+    <label>IsoPath: <input type="text" name="IsoPath" value="{{ config.IsoPath }}" size="50"></label><br>
+    <label>UpdateDir: <input type="text" name="UpdateDir" value="{{ config.UpdateDir }}" size="50"></label><br>
+    <label>WorkDir: <input type="text" name="WorkDir" value="{{ config.WorkDir }}" size="50"></label><br>
+    <label>MountDir: <input type="text" name="MountDir" value="{{ config.MountDir }}" size="50"></label><br>
+    <label>OutputIso: <input type="text" name="OutputIso" value="{{ config.OutputIso }}" size="50"></label><br>
+    <label>OscdimgPath: <input type="text" name="OscdimgPath" value="{{ config.OscdimgPath }}" size="50"></label><br>
+    <label>UsbDrive: <input type="text" name="UsbDrive" value="{{ config.UsbDrive }}" size="10"></label><br>
+    <input type="submit" value="Save">
+  </form>
+  <p><a href="{{ url_for('main.index') }}">Back to Home</a></p>
+</body>
+</html>
